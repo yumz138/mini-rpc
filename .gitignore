@@ -2,3 +2,5 @@ build/
 .vscode/
 *.o
 
+src/main
+tests/task_queue_test
