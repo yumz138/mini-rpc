@@ -1,7 +1,7 @@
 #include <iostream>
 
 int main() {
-    std::cout << "mini-rpc start" << std::endl;
+    std::cout << "14234132" << std::endl;
     return 0;
 }
 
