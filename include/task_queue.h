@@ -1,5 +1,5 @@
 #pragma once
-// #include <cstddef>   // std::size_t
+#include <cstddef>   // std::size_t
 #include <deque>     // std::deque<int>
 #include <mutex>     // std::mutex、std::lock_guard
 #include <optional>  // std::optional<int>、std::nullopt（C++17）
