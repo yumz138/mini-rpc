@@ -7,7 +7,7 @@
 // const int_queue& 只能调用 const 成员函数；
 // 如果 empty() / front() 忘了标 const，这个函数一编译就报 discards qualifiers。
 // 它自己从不被 cout 观察，作用是让编译器替我验证 const 正确性。
-static void print_const(const int_queue& q){
+static void print_const(const task_queue<int>& q){
     const auto head = q.front();
     std::cout << "const empty = " << q.empty()
               << " front = " << (head ? std::to_string(*head) : std::string("nullopt"))
@@ -15,7 +15,7 @@ static void print_const(const int_queue& q){
 }
 
 int main() {
-    int_queue q;
+    task_queue<int> q;
     q.push(1);
     q.push(2);
     q.push(3);
@@ -35,7 +35,7 @@ int main() {
     std::cout << std::endl;
     std::cout << "empty = " << q.empty() << '\n';
     print_const(q);
-    int_queue cq;
+    task_queue<int> cq;
     constexpr int k_per_Thread = 10000;
     const auto producer = [&cq](){
         for(int i = 0;i < k_per_Thread; ++i){
