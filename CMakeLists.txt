@@ -9,3 +9,6 @@ add_executable(task_queue_test tests/task_queue_test.cpp)
 target_include_directories(task_queue_test PRIVATE include)
 find_package(Threads REQUIRED)                                  # 找到系统线程库（Linux 上是 pthread）
 target_link_libraries(task_queue_test PRIVATE Threads::Threads) # 把线程库链到你的测试目标上
+add_executable(thread_pool_test tests/thread_pool_test.cpp)
+target_include_directories(thread_pool_test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
+target_link_libraries(thread_pool_test PRIVATE Threads::Threads)
